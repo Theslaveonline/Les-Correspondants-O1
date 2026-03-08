@@ -1,0 +1,8 @@
+{
+  "name": "Les Correspondants",
+  "description": "A refined telemedicine platform connecting patients with global medical expertise.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
